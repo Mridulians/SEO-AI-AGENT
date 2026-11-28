@@ -1,0 +1,85 @@
+{
+  "url": "http://example.com",
+  "created": "2026-11-28T14:54:25+05:30",
+  "score": 42,
+  "checks": [
+    {
+      "name": "Page title",
+      "passed": true,
+      "evidence": "Example Domain",
+      "action": "Write a unique title describing the page and its purpose."
+    },
+    {
+      "name": "Title length",
+      "passed": false,
+      "evidence": "14 characters",
+      "action": "Review the title for clarity. 30–60 characters is a rough editorial guideline, not a ranking rule."
+    },
+    {
+      "name": "Meta description",
+      "passed": false,
+      "evidence": "Missing",
+      "action": "Add a specific, useful summary with a natural call to action."
+    },
+    {
+      "name": "Description length",
+      "passed": false,
+      "evidence": "0 characters",
+      "action": "Aim for a concise summary; 70–160 characters is a rough guideline, not a search-engine requirement."
+    },
+    {
+      "name": "Main heading",
+      "passed": false,
+      "evidence": "0 H1 headings",
+      "action": "Review the heading hierarchy and use a clear main heading for the page."
+    },
+    {
+      "name": "Image alternatives",
+      "passed": true,
+      "evidence": "0 of 0 images lack an alt attribute",
+      "action": "Describe informative images with alt text. Keep alt=\"\" for purely decorative images."
+    },
+    {
+      "name": "Canonical declaration",
+      "passed": false,
+      "evidence": "Missing",
+      "action": "Review duplicate URLs and declare the preferred canonical URL where appropriate. Presence alone does not validate it."
+    },
+    {
+      "name": "Mobile viewport",
+      "passed": true,
+      "evidence": "width=device-width,initial-scale=1",
+      "action": "Add a viewport meta tag with width=device-width and test the responsive layout."
+    },
+    {
+      "name": "Document language",
+      "passed": true,
+      "evidence": "en",
+      "action": "Declare the document language on the html element for accessibility."
+    },
+    {
+      "name": "HTTPS",
+      "passed": false,
+      "evidence": "http",
+      "action": "Serve the page over HTTPS."
+    },
+    {
+      "name": "Meta indexing directive",
+      "passed": true,
+      "evidence": "No meta robots directive",
+      "action": "If the page should appear in search, review and remove its noindex directive."
+    },
+    {
+      "name": "Social preview title",
+      "passed": false,
+      "evidence": "Missing",
+      "action": "Add Open Graph title, description and image metadata for social sharing."
+    }
+  ],
+  "headings": [],
+  "title": "Example Domain",
+  "description": "",
+  "content_excerpt": "Example Domain This domain is for use in documentation examples without needing permission. This is not a service; avoid relying on it for testing and monitoring purposes.",
+  "ai_status": "Not requested — rule-based audit",
+  "ai_recommendations": ""
+}

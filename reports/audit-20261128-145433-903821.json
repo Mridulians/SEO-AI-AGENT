@@ -1,0 +1,142 @@
+{
+  "url": "https://www.python.org",
+  "created": "2026-11-28T14:54:33+05:30",
+  "score": 67,
+  "checks": [
+    {
+      "name": "Page title",
+      "passed": true,
+      "evidence": "Welcome to Python.org",
+      "action": "Write a unique title describing the page and its purpose."
+    },
+    {
+      "name": "Title length",
+      "passed": false,
+      "evidence": "21 characters",
+      "action": "Review the title for clarity. 30–60 characters is a rough editorial guideline, not a ranking rule."
+    },
+    {
+      "name": "Meta description",
+      "passed": true,
+      "evidence": "The official home of the Python Programming Language",
+      "action": "Add a specific, useful summary with a natural call to action."
+    },
+    {
+      "name": "Description length",
+      "passed": false,
+      "evidence": "52 characters",
+      "action": "Aim for a concise summary; 70–160 characters is a rough guideline, not a search-engine requirement."
+    },
+    {
+      "name": "Main heading",
+      "passed": false,
+      "evidence": "5 H1 headings",
+      "action": "Review the heading hierarchy and use a clear main heading for the page."
+    },
+    {
+      "name": "Image alternatives",
+      "passed": true,
+      "evidence": "0 of 1 images lack an alt attribute",
+      "action": "Describe informative images with alt text. Keep alt=\"\" for purely decorative images."
+    },
+    {
+      "name": "Canonical declaration",
+      "passed": false,
+      "evidence": "Missing",
+      "action": "Review duplicate URLs and declare the preferred canonical URL where appropriate. Presence alone does not validate it."
+    },
+    {
+      "name": "Mobile viewport",
+      "passed": true,
+      "evidence": "width=device-width, initial-scale=1.0",
+      "action": "Add a viewport meta tag with width=device-width and test the responsive layout."
+    },
+    {
+      "name": "Document language",
+      "passed": true,
+      "evidence": "en",
+      "action": "Declare the document language on the html element for accessibility."
+    },
+    {
+      "name": "HTTPS",
+      "passed": true,
+      "evidence": "https",
+      "action": "Serve the page over HTTPS."
+    },
+    {
+      "name": "Meta indexing directive",
+      "passed": true,
+      "evidence": "No meta robots directive",
+      "action": "If the page should appear in search, review and remove its noindex directive."
+    },
+    {
+      "name": "Social preview title",
+      "passed": true,
+      "evidence": "Welcome to Python.org",
+      "action": "Add Open Graph title, description and image metadata for social sharing."
+    }
+  ],
+  "headings": [
+    {
+      "level": "h1",
+      "text": "Functions Defined"
+    },
+    {
+      "level": "h1",
+      "text": "All the Flow You’d Expect"
+    },
+    {
+      "level": "h1",
+      "text": "Compound Data Types"
+    },
+    {
+      "level": "h1",
+      "text": "Intuitive Interpretation"
+    },
+    {
+      "level": "h1",
+      "text": "Quick & Easy to Learn"
+    },
+    {
+      "level": "h2",
+      "text": "Get Started"
+    },
+    {
+      "level": "h2",
+      "text": "Download"
+    },
+    {
+      "level": "h2",
+      "text": "Docs"
+    },
+    {
+      "level": "h2",
+      "text": "Jobs"
+    },
+    {
+      "level": "h2",
+      "text": "Latest News"
+    },
+    {
+      "level": "h2",
+      "text": "Upcoming Events"
+    },
+    {
+      "level": "h2",
+      "text": "Success Stories"
+    },
+    {
+      "level": "h2",
+      "text": "Use Python for…"
+    },
+    {
+      "level": "h2",
+      "text": ">>> Python Software Foundation"
+    }
+  ],
+  "title": "Welcome to Python.org",
+  "description": "The official home of the Python Programming Language",
+  "content_excerpt": "Welcome to Python.org Notice: This page displays a fallback because interactive scripts did not run. Possible causes include disabled JavaScript or failure to load scripts or stylesheets. Skip to content ▼ Close Python PSF Docs PyPI Jobs Community ▲ The Python Network Donate ≡ Menu Search This Site GO A A Smaller Larger Reset Socialize LinkedIn Mastodon Chat on IRC Twitter About Applications Quotes Getting Started Help Downloads All releases Source code Windows macOS Android iOS Other Platforms License Alternative Implementations Documentation Docs Audio/Visual Talks Beginner's Guide FAQ Non-English Docs PEP Index Python Books Python Essays Community Diversity Mailing Lists IRC Forums PSF Annual Impact Report Python Conferences Special Interest Groups Python Logo Python Wiki Code of Conduct Community Awards Get Involved Shared Stories Success Stories Arts Business Education Engineering Government Scientific Software Development News Python News PSF Newsletter PSF News PyCon US News Python Insider News from the Community Events Python Events User Group Events Python Events Archive User Group Events Archive Submit an Event >_ Launch Interactive Shell # Write Fibonacci series up to n >>> def fib ( n ): ... a , b = 0 , 1 ... while a < n : ... print ( a , end = ' ' ) ... a , b = b , a + b ... print () ... >>> fib ( 1000 ) 0 1 1 2 3 5 8 13 21 34 55 89 144 233 377 610 987 Functions Defined The core of extensible programming is defining functions. Python allows mandatory and optional arguments, keyword arguments, and even arbitrary argument lists. More about defining functions # For loop on a list >>> numbers = [ 2 , 4 , 6 , 8 ] >>> product = 1 >>> for number in numbers : ... product = product * number ... >>> print ( 'The product is:' , product ) The product is: 384 All the Flow You’d Expect Python knows the usual control flow statements that other languages speak — if , for , while and range — with some of its own twists, of course. More control flow tools # List comprehensions >>> fruits = [ 'Banana' , 'Apple' , 'Lime' ] >>> loud_fruits = [ fruit . upper () for fruit in fruits ] >>> print ( loud_fruits ) ['BANANA', 'APPLE', 'LIME'] # List and the enumerate function >>> list ( enumerate ( fruits )) [(0, 'Banana'), (1, 'Apple'), (2, 'Lime')] Compound Data Types Lists (known as arrays in other languages) are one of the compound data types that Python understands. Lists can be indexed, sliced and manipulated with other built-in functions. More about lists # Simple arithmetic >>> 1 / 2 0.5 >>> 2 ** 3 8 >>> 17 / 3 # true division returns a float 5.666666666666667 >>> 17 // 3 # floor division 5 Intuitive Interpretation Calculations are simple with Python, and expression syntax is straightforward: the operators + , - , * and / work as expected; parentheses () can be used for grouping. More about simple math functions . # Simple output (with Unicode) >>> print ( \"Hello, I'm Python!\" ) Hello, I'm Python! # Input, assignment >>> name = input ( 'What is your name? \\n ' ) >>> print ( f 'Hi, { name } .' ) What is your name? Python Hi, Python. Quick & Easy to Learn Experienced programmers in any other language can pick up Python very quickly, and beginners find the clean syntax and indentation structure easy to learn. Whet your appetite with our Python overview. Python is a programming language that lets you work quickly and integrate systems more effectively. Learn More Get Started Whether you're new to programming or an experienced developer, it's easy to learn and use Python. Start with our Beginner’s Guide Download Python source code and installers are available for download for all versions! Latest: Python 3.15.2 Docs Documentation for Python's standard library, along with tutorials and guides, are available online. docs.python.org Jobs Looking for work or have a Python related position that you're trying to hire for? Our relaunched community-run job board is the place to go. jobs.python.org Latest News More news 2026- 11-24 Reopening the PSF Grants Program with Twice-Yearly Funding Rounds 2026- 11-18 De-fanging dangerous triggers in GitHub Actions across an organization 2026- 11-16 XTM Transifex sponsors Python’s documentation translations 2026- 11-13 Python is for everyone: Join in the PSF year-end fundraiser & membership drive! 2026- 11-10 Python 3.16.0 alpha 2 is now available Upcoming Events More 2026- 11-29 PyLadies Asia Conference 2026 2026- 12-10 Python Camp Workshop 2026- 12-12 PyCon Tajikistan 2026 2026- 12-12 PyCon mini Tokyo 2026 2026- 12-19 SciPy India 2026 Success Stories More Maintaining our ever-evolving Python codebase poses an intricate challenge: how do we make updates to reflect the changing rules and regulations of 200+ global markets without compromising access to the systems that our engineers and traders use on a daily basis? While an inner layer of shared business logic enables coherency in our codebase performance, it also means small regulatory changes can impact many systems. In this article, P",
+  "ai_status": "Not requested — rule-based audit",
+  "ai_recommendations": ""
+}
